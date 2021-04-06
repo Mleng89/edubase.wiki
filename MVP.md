@@ -1,22 +1,28 @@
 # Tier 1
+
 - [ ] Wireframe the platform
+
+  ![Alpha](/Users/mleng/Desktop/Dev/eduproject/Alpha.png)
+
 - [ ] Decide on a database
 
 <details>
   <summary>Database options</summary>
 
+
  - PostgreSQL (relational)
  - Firebase (nonrelational)
- </details>
+   </details>
 
 
 - [ ] Log in users
+
 <details>
   <summary>Users can:</summary>
+
 
  - Upload lesson plans
  - Save lesson plans
  - Save songs/Create playlists (potential)
  - Editable calendar (todo items or reminders)
- </details>
-
+   </details>
