@@ -1,6 +1,6 @@
 # Tier 1
 
-- [ ] Wireframe the platform
+- [x] Wireframe the platform
 
   ![Alpha](https://raw.githubusercontent.com/Mleng89/edubase/main/public/Alpha.png)
 
