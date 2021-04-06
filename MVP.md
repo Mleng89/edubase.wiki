@@ -1,0 +1,22 @@
+# Tier 1
+- [ ] Wireframe the platform
+- [ ] Decide on a database
+
+<details>
+  <summary>Database options</summary>
+
+ - PostgreSQL (relational)
+ - Firebase (nonrelational)
+ </details>
+
+
+- [ ] Log in users
+<details>
+  <summary>Users can:</summary>
+
+ - Upload lesson plans
+ - Save lesson plans
+ - Save songs/Create playlists (potential)
+ - Editable calendar (todo items or reminders)
+ </details>
+
