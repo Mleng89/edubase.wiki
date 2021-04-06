@@ -2,7 +2,7 @@
 
 - [ ] Wireframe the platform
 
-  ![Alpha](/Users/mleng/Desktop/Dev/eduproject/Alpha.png)
+  ![Alpha](https://raw.githubusercontent.com/Mleng89/edubase/main/public/Alpha.png)
 
 - [ ] Decide on a database
 
