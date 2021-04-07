@@ -12,7 +12,15 @@
 
  - PostgreSQL (relational)
  - Firebase (nonrelational)
-   </details>
+</details>
+
+<details>
+  <summary>Database will hold:</summary>
+
+
+ - Uploaded lesson plans/ideas
+ - Songs DB for teachers
+</details>
 
 
 - [ ] Log in users
