@@ -4,6 +4,9 @@
 
   ![Alpha](https://raw.githubusercontent.com/Mleng89/edubase/main/public/Alpha.png)
 
+***
+
+
 - [ ] Decide on a database
 
 <details>
@@ -22,6 +25,8 @@
  - Songs DB for teachers
 </details>
 
+
+***
 
 - [ ] Log in users
 
